@@ -1,0 +1,260 @@
+{
+  "success": true,
+  "metadata": {
+    "projeto": "Dezlumbrante",
+    "total_registros": 20,
+    "periodo": {
+      "inicio": "2026-01-05",
+      "fim": "2026-04-20"
+    }
+  },
+  "data": [
+    {
+      "id": 1,
+      "nome": "Base Líquida Matte",
+      "categoria": "Pele",
+      "preco": 59.90,
+      "descricao": "Alta cobertura e longa duração",
+      "imagem": null,
+      "quantidade": 20,
+      "created_at": "2026-01-05 10:00:00",
+      "updated_at": "2026-01-05 10:00:00"
+    },
+    {
+      "id": 2,
+      "nome": "Batom Vermelho Clássico",
+      "categoria": "Boca",
+      "preco": 29.90,
+      "descricao": "Cor intensa e duração de até 8 horas",
+      "imagem": null,
+      "quantidade": 35,
+      "created_at": "2026-01-08 10:00:00",
+      "updated_at": "2026-01-08 10:00:00"
+    },
+    {
+      "id": 3,
+      "nome": "Máscara de Cílios Volume",
+      "categoria": "Olhos",
+      "preco": 39.90,
+      "descricao": "Efeito volume e curvatura extrema",
+      "imagem": null,
+      "quantidade": 18,
+      "created_at": "2026-01-10 10:00:00",
+      "updated_at": "2026-01-10 10:00:00"
+    },
+    {
+      "id": 4,
+      "nome": "Paleta de Sombras Nude",
+      "categoria": "Olhos",
+      "preco": 89.90,
+      "descricao": "12 tons nude para looks do dia a dia",
+      "imagem": null,
+      "quantidade": 12,
+      "created_at": "2026-01-15 10:00:00",
+      "updated_at": "2026-01-15 10:00:00"
+    },
+    {
+      "id": 5,
+      "nome": "Blush Rosado",
+      "categoria": "Pele",
+      "preco": 34.90,
+      "descricao": "Toque natural e acabamento acetinado",
+      "imagem": null,
+      "quantidade": 25,
+      "created_at": "2026-01-20 10:00:00",
+      "updated_at": "2026-01-20 10:00:00"
+    },
+    {
+      "id": 6,
+      "nome": "Gloss Labial Pink",
+      "categoria": "Boca",
+      "preco": 19.90,
+      "descricao": "Brilho intenso com hidratação",
+      "imagem": null,
+      "quantidade": 40,
+      "created_at": "2026-02-02 10:00:00",
+      "updated_at": "2026-02-02 10:00:00"
+    },
+    {
+      "id": 7,
+      "nome": "Contorno Facial",
+      "categoria": "Pele",
+      "preco": 49.90,
+      "descricao": "Define e esculpe o rosto com naturalidade",
+      "imagem": null,
+      "quantidade": 10,
+      "created_at": "2026-02-05 10:00:00",
+      "updated_at": "2026-02-05 10:00:00"
+    },
+    {
+      "id": 8,
+      "nome": "Delineador Líquido Preto",
+      "categoria": "Olhos",
+      "preco": 24.90,
+      "descricao": "Traço preciso e resistente à água",
+      "imagem": null,
+      "quantidade": 30,
+      "created_at": "2026-02-10 10:00:00",
+      "updated_at": "2026-02-10 10:00:00"
+    },
+    {
+      "id": 9,
+      "nome": "Pó Facial Translúcido",
+      "categoria": "Pele",
+      "preco": 44.90,
+      "descricao": "Matifica e fixa a maquiagem por horas",
+      "imagem": null,
+      "quantidade": 22,
+      "created_at": "2026-02-14 10:00:00",
+      "updated_at": "2026-02-14 10:00:00"
+    },
+    {
+      "id": 10,
+      "nome": "Batom Nude Acetinado",
+      "categoria": "Boca",
+      "preco": 32.90,
+      "descricao": "Tom nude versátil para qualquer ocasião",
+      "imagem": null,
+      "quantidade": 28,
+      "created_at": "2026-02-20 10:00:00",
+      "updated_at": "2026-02-20 10:00:00"
+    },
+    {
+      "id": 11,
+      "nome": "Primer Facial",
+      "categoria": "Pele",
+      "preco": 69.90,
+      "descricao": "Prepara a pele e prolonga a maquiagem",
+      "imagem": null,
+      "quantidade": 8,
+      "created_at": "2026-03-01 10:00:00",
+      "updated_at": "2026-03-01 10:00:00"
+    },
+    {
+      "id": 12,
+      "nome": "Lápis de Olho Preto",
+      "categoria": "Olhos",
+      "preco": 14.90,
+      "descricao": "Textura macia e fácil aplicação",
+      "imagem": null,
+      "quantidade": 45,
+      "created_at": "2026-03-05 10:00:00",
+      "updated_at": "2026-03-05 10:00:00"
+    },
+    {
+      "id": 13,
+      "nome": "Iluminador Dourado",
+      "categoria": "Pele",
+      "preco": 54.90,
+      "descricao": "Realça as maçãs do rosto com brilho dourado",
+      "imagem": null,
+      "quantidade": 15,
+      "created_at": "2026-03-10 10:00:00",
+      "updated_at": "2026-03-10 10:00:00"
+    },
+    {
+      "id": 14,
+      "nome": "Lip Liner Marrom",
+      "categoria": "Boca",
+      "preco": 17.90,
+      "descricao": "Delineia e define os lábios com precisão",
+      "imagem": null,
+      "quantidade": 33,
+      "created_at": "2026-03-15 10:00:00",
+      "updated_at": "2026-03-15 10:00:00"
+    },
+    {
+      "id": 15,
+      "nome": "Paleta de Blush",
+      "categoria": "Pele",
+      "preco": 79.90,
+      "descricao": "4 tons de blush para todos os tons de pele",
+      "imagem": null,
+      "quantidade": 5,
+      "created_at": "2026-03-20 10:00:00",
+      "updated_at": "2026-03-20 10:00:00"
+    },
+    {
+      "id": 16,
+      "nome": "Máscara Colorida Azul",
+      "categoria": "Olhos",
+      "preco": 44.90,
+      "descricao": "Cor vibrante para looks ousados",
+      "imagem": null,
+      "quantidade": 9,
+      "created_at": "2026-04-01 10:00:00",
+      "updated_at": "2026-04-01 10:00:00"
+    },
+    {
+      "id": 17,
+      "nome": "Batom Líquido Matte",
+      "categoria": "Boca",
+      "preco": 27.90,
+      "descricao": "Acabamento matte de longa duração",
+      "imagem": null,
+      "quantidade": 38,
+      "created_at": "2026-04-05 10:00:00",
+      "updated_at": "2026-04-05 10:00:00"
+    },
+    {
+      "id": 18,
+      "nome": "Base em Pó",
+      "categoria": "Pele",
+      "preco": 62.90,
+      "descricao": "Cobertura média com acabamento natural",
+      "imagem": null,
+      "quantidade": 14,
+      "created_at": "2026-04-10 10:00:00",
+      "updated_at": "2026-04-10 10:00:00"
+    },
+    {
+      "id": 19,
+      "nome": "Sombra Unitária Vinho",
+      "categoria": "Olhos",
+      "preco": 12.90,
+      "descricao": "Pigmentação intensa em tom vinho",
+      "imagem": null,
+      "quantidade": 50,
+      "created_at": "2026-04-15 10:00:00",
+      "updated_at": "2026-04-15 10:00:00"
+    },
+    {
+      "id": 20,
+      "nome": "Fixador de Maquiagem",
+      "categoria": "Pele",
+      "preco": 57.90,
+      "descricao": "Sela a maquiagem e controla o brilho",
+      "imagem": null,
+      "quantidade": 16,
+      "created_at": "2026-04-20 10:00:00",
+      "updated_at": "2026-04-20 10:00:00"
+    }
+  ],
+  "categorias": [
+    {
+      "id": 1,
+      "nome": "Pele",
+      "descricao": "Produtos para a pele do rosto",
+      "cor": "#FF69B4",
+      "icone": "✨",
+      "created_at": "2026-01-01 10:00:00"
+    },
+    {
+      "id": 2,
+      "nome": "Boca",
+      "descricao": "Produtos para os lábios",
+      "cor": "#E91E8C",
+      "icone": "💄",
+      "created_at": "2026-01-01 10:00:00"
+    },
+    {
+      "id": 3,
+      "nome": "Olhos",
+      "descricao": "Produtos para os olhos",
+      "cor": "#9C27B0",
+      "icone": "👁️",
+      "created_at": "2026-01-01 10:00:00"
+    }
+  ],
+  "total": 20
+}
